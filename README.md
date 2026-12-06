@@ -18,7 +18,8 @@
       --muted: #9898a6;
       --ok: #38d996;
     }
-    * { box-sizing: border-box; font-family: "Courier New", monospace; }
+    * { box-sizing: border-box; font-family:
+index.html "Courier New", monospace; }
     body { margin: 0; padding: 12px; background: var(--bg); color: var(--text); }
     header { display: flex; align-items: center; gap: 12px; padding: 14px; margin-bottom: 12px;
       background: var(--panel); border: 1px solid var(--border); border-left: 4px solid var(--gold); }
